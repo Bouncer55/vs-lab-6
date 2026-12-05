@@ -16,4 +16,4 @@ int main(int argc, char *argv[]) {
     return 0;
 }
 ```
-https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Google_2026_logo.svg/330px-Google_2026_logo.svg.png?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail
+![Изображение](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Google_2026_logo.svg/330px-Google_2026_logo.svg.png?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
